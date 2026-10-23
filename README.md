@@ -1,6 +1,6 @@
-# CQ Dashboard — Post Sale - Whatsapp · September 2026
+# CQ Dashboard — Post Sale - Whatsapp · October 2026
 
-Interactive quality-audit dashboard for CaratLane's Post Sale - Whatsapp, covering **231 audits** across 9 agents for September 2026 (audit cycle 26 Aug – 25 Sep 2026).
+Interactive quality-audit dashboard for CaratLane's Post Sale - Whatsapp, covering **123 audits** across 10 agents for October 2026 (audit cycle 26 Sep – 25 Oct 2026).
 
 ## Files
 - `index.html` — main dashboard page
